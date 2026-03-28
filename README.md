@@ -1,0 +1,1 @@
+Piersza zmiana - opis projektu . GIT od podstaw. 
